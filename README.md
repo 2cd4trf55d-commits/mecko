@@ -1,2 +1,0 @@
-# mecko
-Meine Fitness-App
